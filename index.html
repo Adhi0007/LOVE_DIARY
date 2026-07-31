@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f8a8bb"><meta name="description" content="A tiny love diary for Lilo🌸">
+  <title>Love Diary · Lutin & Lilo🌸</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="loading" class="loading" aria-live="polite"><div class="loader-heart">♡</div><p>Opening your love diary…</p></div>
+  <div id="particles" aria-hidden="true"></div>
+  <main id="app" class="app" hidden>
+    <section id="lock" class="screen lock-screen active" aria-labelledby="lock-title">
+      <div class="glass card lock-card"><span class="eyebrow">for Lilo🌸</span><div class="hero-heart">♡</div><h1 id="lock-title">Love Diary</h1><p>Our little place for every sweet memory.</p>
+      <div class="pin-dots" aria-label="Password digits"><i></i><i></i><i></i><i></i></div><p id="pin-message" class="hint">Enter our special date</p>
+      <div class="keypad" aria-label="Password keypad"></div></div>
+    </section>
+    <section id="wrong" class="screen" aria-labelledby="wrong-title"><div class="glass card centered"><div class="big-emoji">🥺</div><h2 id="wrong-title">Almost, my love!</h2><p>That tiny secret isn’t quite right. Try our special date again.</p><button class="btn primary" data-action="retry">Try again ♡</button></div></section>
+    <section id="awaiting" class="screen" aria-labelledby="awaiting-title"><div class="glass card centered"><div class="gift-wrap">🎀</div><span class="eyebrow">password accepted</span><h2 id="awaiting-title">A surprise is awaiting you!</h2><p>There are little pieces of my heart waiting inside.</p><button class="btn primary" data-action="open-menu">Open my gift ✨</button></div></section>
+    <section id="menu" class="screen" aria-labelledby="menu-title"><div class="page-shell"><header class="top"><button class="icon-btn" data-action="lock" aria-label="Lock diary">⌂</button><div><span class="eyebrow">Lutin ♡ Lilo🌸</span><h2 id="menu-title">Choose a little surprise</h2></div></header><div id="gift-grid" class="gift-grid"></div></div></section>
+    <section id="page" class="screen" aria-live="polite"></section>
+  </main>
+  <template id="page-template"><div class="page-shell"><header class="top"><button class="icon-btn" data-action="menu" aria-label="Back to gifts">←</button><span class="eyebrow">Love Diary</span></header><article class="glass page-card"></article></div></template>
+  <script src="config.js"></script><script src="app.js"></script>
+</body></html>
